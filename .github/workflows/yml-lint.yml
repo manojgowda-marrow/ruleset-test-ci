@@ -33,3 +33,6 @@ jobs:
             echo "$FILES"
             yamllint $FILES
           fi
+
+
+          echo "From rulset-test-ci repo"
